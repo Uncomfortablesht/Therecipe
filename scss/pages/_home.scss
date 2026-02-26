@@ -1,0 +1,126 @@
+@use "../abstract/" as *;
+@use "../base/" as *;
+
+.homeBanner {
+  padding: 4rem 0;
+  @include mediaQuery(520px) {
+    h1 {
+      padding-top: 5rem;
+    }
+  }
+  &__wrapper {
+    @include gridFixed(2, 1rem);
+    align-items: center;
+
+    @include mediaQuery(520px) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+  &__left {
+    padding-right: 3rem;
+    small {
+      text-transform: uppercase;
+      color: $clr--primary;
+      letter-spacing: 1rem;
+    }
+    h3 {
+      font-size: 40px;
+      line-height: 4rem;
+      margin: 0.5rem 0;
+      color: $clr--dark;
+      font-family: $font--secondary;
+    }
+    p {
+      font-size: 15px;
+      margin: 0.5rem 0;
+      margin-bottom: 1rem;
+      color: $clr--dark;
+    }
+  }
+}
+
+.homeRecipeweek {
+  padding-top: 4rem 0;
+  &__slider {
+    display: flex;
+    gap: 2rem;
+  }
+
+  h4 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $clr--primary;
+
+    &::before,
+    &::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background-color: $clr--primary;
+    }
+  }
+
+  //   &__cards {
+  //     display: flex;
+  //   }
+}
+
+.homeBanner2 {
+  padding-bottom: 4rem;
+  h4 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: $clr--primary;
+    padding-bottom: 2rem;
+
+    &::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background-color: $clr--primary;
+    }
+  }
+  @include mediaQuery(520px) {
+    h1 {
+      padding-top: 5rem;
+    }
+  }
+  &__wrapper {
+    @include gridFixed(2, 1rem);
+    align-items: center;
+
+    @include mediaQuery(520px) {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+  &__left {
+    padding-right: 3rem;
+    small {
+      text-transform: uppercase;
+      color: $clr--primary;
+      letter-spacing: 1rem;
+    }
+    h3 {
+      font-size: 40px;
+      line-height: 4rem;
+      margin: 0.5rem 0;
+      color: $clr--dark;
+      font-family: $font--secondary;
+    }
+    p {
+      font-size: 15px;
+      margin: 0.5rem 0;
+      margin-bottom: 1rem;
+      color: $clr--dark;
+      text-align: justify;
+    }
+  }
+}
+
+.homeNews {
+  background: url(images\bell_pepper.jpeg) center / cover no-repeat;
+}

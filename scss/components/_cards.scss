@@ -1,0 +1,47 @@
+@use "../abstract/" as *;
+
+.card {
+  padding: 3rem 0;
+  padding-bottom: unset;
+
+  img {
+    padding-bottom: 2rem;
+    max-width: 100%;
+    height: 50%;
+  }
+  &__details {
+    text-align: center;
+   
+    small {
+      letter-spacing: 1rem;
+      color: $clr--primary;
+      padding-bottom: 1rem;
+      
+    }
+    
+    h5 {
+      margin-bottom: 1rem;
+
+    }
+    p {
+      margin-bottom: 1rem;
+      text-align: justify;
+      font-size: 18px;
+      
+    }
+  }
+}
+
+// .cardIcon{
+//     padding: 4rem;
+//     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+//     img{
+//         width: 7rem;
+//     }
+//     &__details{
+//         h5{
+//             margin: 1.5rem 0;
+//         }
+//     }
+// }
